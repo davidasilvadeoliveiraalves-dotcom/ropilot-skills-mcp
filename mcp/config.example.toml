@@ -1,0 +1,16 @@
+[mcp_servers.Roblox_Studio]
+command = "cmd.exe"
+args = ["/c", '%LOCALAPPDATA%\Roblox\mcp.bat']
+
+[mcp_servers.blender]
+command = "uvx"
+args = ["mcp-for-blender"]
+
+[mcp_servers.studio_bridge]
+command = 'C:\caminho\ropilot-skills-mcp\.venv\Scripts\python.exe'
+args = ["-B", 'C:\caminho\ropilot-skills-mcp\mcp\studio_bridge\server.py']
+
+# Opcional. Ajuste para seus caminhos locais antes de ativar.
+# [mcp_servers.studio_bridge.env]
+# STUDIO_BRIDGE_DIR = 'C:\caminho\StudioBridge'
+# STUDIO_BRIDGE_BLENDER = 'C:\caminho\Blender\blender.exe'
