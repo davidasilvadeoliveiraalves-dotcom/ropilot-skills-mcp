@@ -34,6 +34,6 @@ Os nomes ropilot-* são atalhos históricos. A ativação das skills usa o Studi
 
 ## Diagnóstico
 
-O script test_bridge.py usa um cliente MCP por stdio, cria uma subpasta bridge-qa-* no diretório de execução e só trabalha com arquivos de teste. Execute na raiz da instalação com .venv\Scripts\python.exe -B test_bridge.py. Se o Blender mudar de pasta, indique o executável em STUDIO_BRIDGE_BLENDER. Para escolher outra pasta local de entrada e saída use STUDIO_BRIDGE_DIR. Pastas de upload dependem de aprovação separada no Studio.
+O script test_bridge.py usa um cliente MCP por stdio, cria uma subpasta bridge-qa-* no diretório de execução e só trabalha com arquivos de teste. Na raiz do repositório, execute `.\.venv\Scripts\python.exe -B .\mcp\studio_bridge\test_bridge.py`. Se o Blender mudar de pasta, indique o executável em STUDIO_BRIDGE_BLENDER. Para escolher outra pasta local de entrada e saída use STUDIO_BRIDGE_DIR. Pastas de upload dependem de aprovação separada no Studio.
 
 Os testes locais estão em test_bridge.py, test_mesh.py, test_preview.py, test_clip.py e test_publish.py.
