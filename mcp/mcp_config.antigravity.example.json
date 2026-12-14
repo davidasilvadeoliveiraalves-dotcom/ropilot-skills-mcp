@@ -1,0 +1,16 @@
+{
+  "mcpServers": {
+    "Roblox_Studio": {
+      "command": "cmd.exe",
+      "args": ["/c", "%LOCALAPPDATA%\\Roblox\\mcp.bat"]
+    },
+    "blender": {
+      "command": "uvx",
+      "args": ["mcp-for-blender"]
+    },
+    "studio_bridge": {
+      "command": "C:\\Projetos\\ropilot-skills-mcp\\.venv\\Scripts\\python.exe",
+      "args": ["-B", "C:\\Projetos\\ropilot-skills-mcp\\mcp\\studio_bridge\\server.py"]
+    }
+  }
+}

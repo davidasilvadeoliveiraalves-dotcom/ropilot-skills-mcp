@@ -3,6 +3,7 @@ __pycache__/
 *.py[cod]
 .env
 .env.local
+/.agents/mcp_config.json
 .bridge-receipts/
 bridge-qa-*/
 mesh-qa-*/
