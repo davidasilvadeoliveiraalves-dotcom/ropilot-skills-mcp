@@ -2,7 +2,7 @@
 
 **Crie no Roblox Studio. Modele, anime e renderize no Blender. Use as mesmas sete skills no Google Antigravity e no Codex.**
 
-O RoPilot reúne guias que o agente carrega conforme a tarefa e conectores MCP para trabalhar com o seu projeto. Use o Roblox Studio para construir e testar, o Blender para editar a cena aberta e o Studio Bridge para preparar arquivos, prévias e exportações.
+Este projeto comunitário independente adapta, em sete skills para Antigravity e Codex, fluxos de trabalho de criação de jogos Roblox inspirados no Ropilot AI. As skills guiam o agente em tarefas de Luau, construção, modelagem, animação, render e interface. [Site do Ropilot AI](https://ropilot.ai/)
 
 [Instalação](#instalação-no-windows) · [Antigravity](#google-antigravity) · [Codex](#codex) · [Catálogo](#catálogo-de-skills) · [Primeiro uso](#primeiro-uso)
 
@@ -14,6 +14,8 @@ O RoPilot reúne guias que o agente carrega conforme a tarefa e conectores MCP p
 | **Studio Bridge 2.0** | Servidor MCP incluído no repositório. Processa arquivos locais, roda Blender em segundo plano e gera prévias, relatórios e exportações. |
 | **Roblox Studio MCP** | Conector fornecido pelo Roblox Studio. Trabalha com o place aberto e oferece ferramentas para inspecionar, editar e testar. |
 | **MCP for Blender** | Conector e add-on externos para consultar ou editar a cena aberta no Blender. |
+
+O código do [Studio Bridge](mcp/studio_bridge/) acompanha as skills. Os servidores `Roblox_Studio` e `blender` são fornecidos pelo Roblox Studio e pelo projeto MCP for Blender, respectivamente. As entradas dos três estão nos modelos de configuração do [Antigravity](mcp/mcp_config.antigravity.example.json) e do [Codex](mcp/config.example.toml).
 
 ## Instalação no Windows
 
@@ -86,6 +88,10 @@ Experimente um pedido no chat do cliente:
 
 Se uma ferramenta não aparecer, confira o servidor no gerenciador de MCP e teste o caminho do executável. Se o Bridge não encontrar o Blender, defina `STUDIO_BRIDGE_BLENDER` no ambiente do servidor. A variável `STUDIO_BRIDGE_DIR` permite escolher a pasta de entrada e saída. [Guia do Studio Bridge](mcp/studio_bridge/README.md)
 
-### Créditos
+### Origem, marcas e licenças
 
-A skill de UI para simuladores inclui a [atribuição de Check-UI Clean Roblox](skills/ropilot-sim-ui/references/LICENSE.md).
+O projeto é independente de Ropilot AI e da Roblox Corporation. Os nomes de produtos identificam a referência e as integrações. As marcas pertencem aos respectivos titulares.
+
+A atribuição indica a origem do material. Para copiar, adaptar ou redistribuir conteúdo de terceiros, verifique a licença aplicável ou obtenha autorização do titular. [Termos do Ropilot AI](https://ropilot.ai/terms) · [Licenciamento de repositórios no GitHub](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/licensing-a-repository)
+
+A skill de UI para simuladores inclui a [atribuição e licença MIT de Check-UI Clean Roblox](skills/ropilot-sim-ui/references/LICENSE.md).
